@@ -21,7 +21,7 @@ The project demonstrates semantic HTML, structured personal information, lists, 
 
 ## Technology stack
 
-HTML5, vanilla CSS3, CSS Grid, Flexbox, responsive web design, Git, GitHub, and GitHub Pages (planned deployment). No JavaScript framework, npm install, or build step is required.
+HTML5, vanilla CSS3, CSS Grid, Flexbox, responsive web design, Git, GitHub, and GitHub Pages. No JavaScript framework, npm install, or build step is required.
 
 ## Design system
 
@@ -64,17 +64,19 @@ All asset references are relative, making them suitable for a GitHub Pages repos
 
 ## Live demo
 
-**Pending privacy approval, GitHub authentication/network access, and verified deployment.** A live URL will be added only after it has been tested successfully. The requested deployment source is the `main` branch, root directory.
+[View the live website](https://brypaulopez.github.io/student-profile-website/)
+
+Deployed from the `main` branch, root directory, with HTTPS enforced. The live site, image loading, and section targets were verified on November 27, 2026 (Asia/Manila).
 
 ## Screenshots
 
-Not yet captured. Local browser preview was blocked in the preparation environment. Desktop and mobile screenshots should be added after browser verification; all screenshots must show only this anonymized version.
+Desktop and mobile layouts were visually inspected in the browser. Screenshot files are not included in this repository.
 
 ## Validation and known limitations
 
 - Static checks passed for local image references, image alt text, unique IDs, and internal navigation targets in both original and public versions.
 - Public privacy checks passed for removal of original identifiers and photographs.
-- Responsive CSS has been inspected, but visual desktop/mobile behavior has not yet been verified in a browser.
+- Live desktop (1280px) and mobile (390px) layouts were inspected with no horizontal page overflow. All six image instances loaded, all internal navigation targets resolved, and the family navigation link was tested.
 - The contact form is a visual demonstration with a disabled button and no backend. It cannot send messages. The sample email uses the reserved `example.com` domain.
 - SVG placeholders are illustrations, not photographs of real people.
 - No automated accessibility certification or complete cross-browser audit has been performed. White text on the red accent may require further contrast review.
