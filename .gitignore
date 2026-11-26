@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100/
+.Trashes/
+# VS Code local settings
+.vscode/
+*.code-workspace
+# Temporary files and private submission packages
+*.tmp
+*.swp
+*~
+*.zip
+.env
+.env.*
